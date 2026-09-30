@@ -4,6 +4,16 @@ A multi-page e-commerce website for mobile accessories built with HTML5, CSS3, a
 
 ---
 
+## Screenshot
+![Screenshot](slike/scr.jpg)
+
+---
+
+## Link
+https://m-sat.github.io/Web-Shop/
+
+---
+
 ## Features
 - **Responsive Design:** Viewable on mobile and desktop.
 - **Shopping Cart Logic:** Basic "Add to Cart" functionality with a counter.
@@ -16,8 +26,3 @@ A multi-page e-commerce website for mobile accessories built with HTML5, CSS3, a
 - HTML5 (Semantic tags)
 - CSS3 (Flexbox & Custom Styling)
 - JavaScript (DOM Manipulation)
-
----
-
-Screenshot example
-![Screenshot](slike/scr.jpg)
